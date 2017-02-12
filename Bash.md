@@ -7,13 +7,13 @@ Sections
 3. [regexp](#regexp)
 4. [sed](#sed)
 
-## Terminal
+## 1. Terminal
 
 #### Pro Tips:
 - Type `Ctrl + V` followed by `Ctrl + J` to insert a newline in the terminal
 
 
-## grep
+## 2. grep
 
 #### Pro Tips:
 - Use `egrep` instead of `grep` to use the OR (`|`) pipe and specify more than one pattern to match.
@@ -22,7 +22,7 @@ Sections
 - [Grep - An introduction to grep and egrep. How to search for strings inside of files.](http://www.grymoire.com/Unix/Grep.html)
 
 
-## regexp
+## 3. regexp
 
 #### Pro Tips:
 - To have a character modifier set to be 1 or more, instead of 0 or more, use  `[^<][^<]*` and not `[^<]+`
@@ -31,7 +31,7 @@ Sections
 - [Regular Expressions by Bruce Barnett](http://www.grymoire.com/Unix/Regular.html)
 
 
-## sed
+## 4. sed
 
 #### Pro Tips:
 - Use `sed -E` in order to not have to escape `()` and other similar characters.
