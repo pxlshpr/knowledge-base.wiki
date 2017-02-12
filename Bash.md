@@ -5,7 +5,7 @@ Sections
 1. [Terminal](#terminal)
 2. [grep](#grep)
 3. [regexp](#regexp)
-4. [sed](#4.-sed)
+4. [sed](#4-sed)
 
 ## 1. Terminal
 
