@@ -3,7 +3,7 @@
 Sections
 --------
 1. [Git](#1-git)
-2. [CI](#2-ci)
+2. [CI](#2-continuous-integration)
 3. [Design](#3-design)
 
 ## 1. Git
@@ -23,3 +23,13 @@ Sections
    > `git rm --cached <file>`
 
    *from [StackOverflow](http://stackoverflow.com/questions/1274057/how-to-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)*
+   
+## 2. Continuous Integration
+
+#### Links:
+- [Travis CI vs Jenkins](http://stackoverflow.com/questions/32422264/jenkins-vs-travis-ci-which-one-would-you-use-for-a-open-source-project)
+
+## 3. Design
+
+#### Links:
+- [App Icon and Screenshot Maker](http://www.appicon.build)
