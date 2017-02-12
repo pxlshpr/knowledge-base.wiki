@@ -27,7 +27,7 @@ Sections
 #### Pro Tips:
 - To have a character modifier set to be 1 or more, instead of 0 or more, use  `[^<][^<]*` and not `[^<]+`
 
-#### Links:
+#### Reading:
 - [Regular Expressions by Bruce Barnett](http://www.grymoire.com/Unix/Regular.html)
 
 
