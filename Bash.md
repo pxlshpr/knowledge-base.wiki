@@ -2,9 +2,9 @@
 
 Sections
 --------
-1. [Terminal](#terminal)
-2. [grep](#grep)
-3. [regexp](#regexp)
+1. [Terminal](#1-terminal)
+2. [grep](#2-grep)
+3. [regexp](#3-regexp)
 4. [sed](#4-sed)
 
 ## 1. Terminal
