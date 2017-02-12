@@ -1,1 +1,0 @@
-Move all bash based knowledge-based stuff here
