@@ -4,4 +4,8 @@ This is the homepage.
 
 ### What about h3 ones?
 
-![Test Image](https://www.montereyboats.com/zv20170122091237/zupload/site-options/homeboat31.png)
+Here's a list:
+1. Item 1
+2. Item 2
+
+![Test Image](http://i.giphy.com/BaUftdcHB7LRS.gif)
