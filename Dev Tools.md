@@ -26,7 +26,7 @@ Sections
    
 ## 2. Continuous Integration
 
-#### Links:
+#### Reading:
 - [Travis CI vs Jenkins](http://stackoverflow.com/questions/32422264/jenkins-vs-travis-ci-which-one-would-you-use-for-a-open-source-project)
 
 ## 3. Design
