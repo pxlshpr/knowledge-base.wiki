@@ -4,7 +4,6 @@ Sections
 --------
 1. [Git](#1-git)
 2. [CI](#2-continuous-integration)
-3. [Design](#3-design)
 
 ## 1. Git
 
@@ -28,8 +27,3 @@ Sections
 
 #### Reading:
 - [Travis CI vs Jenkins](http://stackoverflow.com/questions/32422264/jenkins-vs-travis-ci-which-one-would-you-use-for-a-open-source-project)
-
-## 3. Design
-
-#### Links:
-- [App Icon and Screenshot Maker](http://www.appicon.build)
