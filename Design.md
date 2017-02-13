@@ -19,7 +19,7 @@ Sections
 ![Color wheel diagram in Luminosity blend mode](https://cdn-images-1.medium.com/max/1600/1*c0A-5JQqtIVjDsI4R3rzGQ.png)
 
 - He then charts all these hues with their luminosity values, resulting in the following diagram. The red, green and blue (RGB) hues are all the low-points while cyan, magenta and yellow (CMY) are the high points.
-![Chart of Luminosity vs. Hue](https://cdn-images-1.medium.com/max/1600/1*Ae52-cwRfQ1lTW1JAXZFow.png)
+   ![Chart of Luminosity vs. Hue](https://cdn-images-1.medium.com/max/1600/1*Ae52-cwRfQ1lTW1JAXZFow.png)
 
 - The important thing to note with the image above, though, is that if you don't count saturation and brightness, shifting a hue towards red, green or blue will decrease the luminosity – while shifting the hue towards yellow, cyan or magenta will increase it. So – if you want a darker variation, you simply have to move the hue towards the RGB points – or otherwise move them towards the CMY points for lighter variations.
 
