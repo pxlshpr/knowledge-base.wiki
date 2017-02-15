@@ -8,7 +8,7 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-6. [📣 Talk: MCE^3 – Practical POP in Swift](#-talk-mce3-practical-pop-in-swift)
+7. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot](#-talk-mce3-practical-pop-in-swift-natasha-murashev-natashatherobot)
 
 ## Section 1 
 
@@ -267,10 +267,6 @@ In addition, our generator can insert HTML markup, create HTML paragraphs, and m
 There really is no limit to where Lorem Ipsum should be used. It doesn't matter if you're building the next Facebook, or if you're the director of marketing for an industrial, heavy equipment seller - Lorem Ipsum ensures everything goes (and reads!) smoothly from design to implementation.
 
 What are you waiting for? Feel free to give it a try!
-
-# Talks
-
-1. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot](#-talk-mce3-practical-pop-in-swift-natasha-murashev-natashatherobot)
 
 ## 📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot
 
