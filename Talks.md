@@ -8,7 +8,7 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-7. [📣 Talk](#talk)
+7. [📣 Talk](#📣-talk)
 
 ## Section 1 
 
