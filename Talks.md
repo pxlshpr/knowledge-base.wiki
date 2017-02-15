@@ -299,7 +299,7 @@ What are you waiting for? Feel free to give it a try!
 - An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says. The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. There's also a tendency of these extensions to accumulate into large blocks of code with no coherent context.
 	> "Turns into a big Frankenstein monster." - @natasamurashev
    
-- She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIViews` and implement the `shake()` functions there. So, something like:
+- She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there. So, something like:
 	```swift
 	import UIKit
 	
