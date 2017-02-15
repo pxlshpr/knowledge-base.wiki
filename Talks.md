@@ -277,11 +277,26 @@ What are you waiting for? Feel free to give it a try!
 	- Create a subclass of `UIImageView`, add a function called `shake()` and copy over the code from SO
 	- Now use `imageView.shake()` wherever required.
 	
-	Describes how – if she then needs to similarly shake a `UIButton`, she'd initially rudimentarily subclass that as well and duplicate the `shake()` func in there (not really!).
+	Describes how – if she then needs to similarly shake a `UIButton`, she'd initially rudimentarily subclass that as well and duplicate the `shake()` func in there (not really!). So, something like:
+	```swift
+	import UIKit
+	
+	class FoodImageView: UIImageView {
+		func shake() {
+			// implementation code
+		}
+	}
+	
+	class ActionButton: UIButton {
+		func shake() {
+			// implementation code
+		}
+	}
+	```
 	
 	The problem arising with this approach is that it completes violates the DRY (Don't Repeat Yourself) principle of software engineering 101 (that has its own set of cons – like having to maintain both sets of code independently) while excessively creating a whole new subclass just for this.
    
-   - An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says. The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. There's also a tendency of these extensions to accumulate into large blocks of code with no coherent context.
+- An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says. The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. There's also a tendency of these extensions to accumulate into large blocks of code with no coherent context.
 	> "Turns into a big Frankenstein monster." - @natasamurashev
    
 - She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIViews` and implement the `shake()` functions there. So, something like:
