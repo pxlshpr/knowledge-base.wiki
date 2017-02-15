@@ -8,7 +8,7 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-7. [Practical POP in Swift – @natashatherobot](#talk)
+7. [📣 Talk](#talk)
 
 ## Section 1 
 
@@ -269,9 +269,8 @@ There really is no limit to where Lorem Ipsum should be used. It doesn't matter 
 What are you waiting for? Feel free to give it a try!
 
 📣 Talk: MCE^3 – Practical POP in Swift
-Talk MCE3 Practical POP in Swift 
 
-## Talk
+## 📣 Talk
 
 - Points out that the examples use in demonstrating POP in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
 
