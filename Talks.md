@@ -8,7 +8,7 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-7. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot](#-talk-mce3-practical-pop-in-swift-natasha-murashev-natashatherobot)
+7. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot](#-talk-mce-3-practical-pop-in-swift-natasha-murashev-natashatherobot)
 
 ## Section 1 
 
