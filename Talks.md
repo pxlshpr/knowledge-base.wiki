@@ -1,8 +1,8 @@
 # Talks
 
-1. [📣 Talk: MCE^3 – Practical POP in Swift](#-talk-mce3-practical-pop-in-swift)
+1. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot](#-talk-mce3-practical-pop-in-swift-natasha-murashev-natashatherobot)
 
-## 📣 Talk: MCE^3 – Practical POP in Swift
+## 📣 Talk: MCE^3 – Practical POP in Swift | Natasha Murashev @natashatherobot
 
 - Points out that the examples use in demonstrating POP in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
 
