@@ -272,8 +272,12 @@ What are you waiting for? Feel free to give it a try!
 
 Points out that the examples use in demonstrating POP in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
 
-### Example: Shaking (and dimming) a UIView subclass
-Outlines an example of shaking a `UIImageView`. Her initial approach would be to:
+### Example: Shaking a UIView subclass
+
+Outlines an example of needing to shake a `UIImageView` for some aspect of her UI.
+
+##### Rudimentary Approach
+Her initial approach would be to:
 
 - Find reusable code from StackOverflow to copy across
 - Create a subclass of `UIImageView`, add a function called `shake()` and copy over the code from SO
@@ -295,14 +299,20 @@ class ActionButton: UIButton {
 	}
 }
 ```
-	
+
+##### The Problem
+
 The problem arising with this approach is that it completes violates the DRY (Don't Repeat Yourself) principle of software engineering 101 (that has its own set of cons – like having to maintain both sets of code independently) while excessively creating a whole new subclass just for this.
-   
+
+##### A better alternative (and its problem)
+
 An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says.
 
 The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. If you then need to add more custom implementation to `UIView`s – say a `dim()` function – these tend to build up into large disorganised files of code with no coherent context. This is especially in the case of swift where extensions don't necessarily have names giving them any context.
 
 > …turns into a big Frankenstein monster.
+
+##### The Solution: Protocols to the resuce
    
 She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
 
