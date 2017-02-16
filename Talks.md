@@ -302,7 +302,7 @@ An alternative to this solution would be to create an extension in Swift (or a c
 
 The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. If you then need to add more custom implementation to `UIView`s – say a `dim()` function – these tend to build up into large disorganised files of code with no coherent context. This is especially in the case of swift where extensions don't necessarily have names giving them any context.
 
-	> …turns into a big Frankenstein monster.
+> …turns into a big Frankenstein monster.
    
 She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
 
