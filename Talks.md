@@ -272,6 +272,7 @@ What are you waiting for? Feel free to give it a try!
 
 - Points out that the examples use in demonstrating POP in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
 
+### Example: Shaking (and dimming) a UIView subclass
 - Outlines an example of shaking a `UIImageView`. Her initial approach would be:
 	- Find reusable code from StackOverflow to copy across
 	- Create a subclass of `UIImageView`, add a function called `shake()` and copy over the code from SO
@@ -296,10 +297,11 @@ What are you waiting for? Feel free to give it a try!
 	
 	The problem arising with this approach is that it completes violates the DRY (Don't Repeat Yourself) principle of software engineering 101 (that has its own set of cons – like having to maintain both sets of code independently) while excessively creating a whole new subclass just for this.
    
-- An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says. The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. There's also a tendency of these extensions to accumulate into large blocks of code with no coherent context.
+- An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says.
+	The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. If you then need to add more custom implementation to `UIView`s – say a `dim()` function – these tend to build up into large disorganised files of code with no coherent context. This is especially in the case of swift where extensions don't necessarily have names giving them any context.
 	> "Turns into a big Frankenstein monster." - @natasamurashev
    
-- She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there. So, something like:
+- She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
 	```swift
 	import UIKit
 	
@@ -308,7 +310,43 @@ What are you waiting for? Feel free to give it a try!
 	extension Shakeable where Self: UIView {
 		
 		func shake() {
-			// implementation code
 		}
+	}
+	
+	class FoodImageView: UIImageView, Shakeable {
+	}
+	
+	class ActionButton: UIButton, Shakeable {
+	}
+	```
+	- She also emphasises how protocol extensions make your intention clear – in this case, that these views are meant to *shake*.
+		If we then want to add in the `dim()` functionality – we could simply include this in another (constrained) protocol extension called `Dimmable`, simply concatenating this to the list of protocols like so: 
+		```swift
+		class FoodImageView: UIImageView, Dimmable {
+		}
+		``` 
+		
+### Example: Loading a cell from a nib and registering it with a tableView
+
+- This example further displays the power of harnessing protocol extensions. She mentions the common practice of using the same string (`"FoodTableViewCell"` in this case) for both the nib's name and the cell's reuse identifier:
+	```swift
+	// FoodViewController
+
+	override func viewDidLoad() {
+		super.viewDidLoad()
+		
+		let foodCellNib = UINib(nibName: "FoodTableViewCell", bundle: nil)
+		tableView.registerNib(foodCellNib, forCellReuseIdentifier: "FoodTableViewCell")
+	}
+	```
+- Her first attempt at de-stringifying this would be the more Obj-c approach of using Swift's version of `NSStringFromClass()` not having to manually type out the class name each time and risk a typo:
+	```swift
+	// FoodViewController
+
+	override func viewDidLoad() {
+		super.viewDidLoad()
+		
+		let foodCellNib = UINib(nibName: "FoodTableViewCell", bundle: nil)
+		tableView.registerNib(foodCellNib, forCellReuseIdentifier: "FoodTableViewCell")
 	}
 	```
