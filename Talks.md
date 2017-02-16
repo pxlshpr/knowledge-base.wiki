@@ -312,7 +312,7 @@ The problem with this is that all other subclasses of `UIView` then unnecessaril
 
 > …turns into a big Frankenstein monster.
 
-##### The Solution: Protocols to the resuce
+##### The Solution: Protocols to the rescue
    
 She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
 
