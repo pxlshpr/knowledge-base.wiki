@@ -338,7 +338,7 @@ She also emphasises how protocol extensions make your intention clear – in th
 
 If we then want to add in the `dim()` functionality – we could simply include this in another (constrained) protocol extension called `Dimmable`, simply concatenating this to the list of protocols like so: `class FoodImageView: UIImageView, Dimmable { }` 
 		
-### Example: Loading a cell from a nib and registering it with a tableView
+### Another example: Loading a cell from a nib and registering it with a tableView
 
 This example further displays the power of harnessing protocol extensions. She mentions the common practice of using the same string (`"FoodTableViewCell"` in this case) for both the nib's name and the cell's reuse identifier:
 
@@ -353,7 +353,11 @@ override func viewDidLoad() {
 }
 ```
 
+#### De-stringifying
+
 Her rudimentary attempt at de-stringifying this would be the more Obj-c approach of using Swift's version of `NSStringFromClass()` – removing the need to manually type out the class name each time and risk a typo. This would replace all the instances of `"FoodTableViewCell"` with `String(FoodTableViewCell)`.
+
+### Modularising
 
 Her first step at modularising this would be to create a protocol extension (that only applies to views) with a static variable `reuseIdentifier` returning the string version of the class:
 
@@ -376,13 +380,17 @@ let identifier CustomTableViewCell.reuseIdentifier
 ```
 
 We can do the same thing with `nibName`'s creating a `NibLoadableView` protocol that similarly returns the class name as the nib name.
+
+#### Harnessing the power of Generics
 	
 Taking this one step further with generics – we can now extend `UITableView` and modularize the code that registers a cell which conforms to both `NibLoadableView` and `ReusableView`. This will allow use to simply call something like `tableView.register(CustomTableViewCell.self)`.
 
 Abstracting things out to this point stops us from focusing that what we're passing in is actually a `UITableViewCell` as we now only care about it being both *nib-loadable* and *reusable*. This is an example of using protocol extensions to abstract out our understanding of the way Apple's frameworks work while decoupling from its semantics.
 
 This also gives us an additional level of security as there are less points of potential errors, in addition to more readability.
-	
+
+#### Simplifying how we dequeue cells
+
 She also talks about fixing the somewhat tedious, legacy concept of dequeuing a cell (for a table view) with this new functionality of having an automated reuse identifier, thus being able to call something like:
 	
 ```swift
@@ -395,5 +403,7 @@ let cell = tableView.dequeueReusableCell(forIndexPath: indexPath) as FoodTableVi
 This makes us code in a way that is arguably how we'd rather interact with Apple's interfaces.
 
 > Swift and protocols can help us extract that ugliness and annoyances of UIKit, and hide them, and make our code more cleaner and safer and readable.
-	
+
+#### Credits
+
 She pays homage to the [initial idea by @gonzalezreal on Medium](https://medium.com/@gonzalezreal/ios-cell-registration-reusing-with-swift-protocol-extensions-and-generics-c5ac4fb5b75e#.ktzumn544)
