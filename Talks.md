@@ -8,7 +8,7 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-7. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha](#-talk-mce3-practical-pop-in-swift--natasha)
+7. [📣 Talk: MCE^3 – Practical POP in Swift | Natasha](#-talk-mce3-practical-pop-in-swift-natasha)
 
 ## Section 1 
 
@@ -276,7 +276,7 @@ Points out that the examples use in demonstrating POP in the [2015 WWDC talk](ht
 
 Outlines an example of needing to shake a `UIImageView` for some aspect of her UI.
 
-##### Rudimentary Approach
+#### Rudimentary Approach
 Her initial approach would be to:
 
 - Find reusable code from StackOverflow to copy across
@@ -300,11 +300,11 @@ class ActionButton: UIButton {
 }
 ```
 
-##### The Problem
+#### The Problem
 
 The problem arising with this approach is that it completes violates the DRY (Don't Repeat Yourself) principle of software engineering 101 (that has its own set of cons – like having to maintain both sets of code independently) while excessively creating a whole new subclass just for this.
 
-##### A better alternative (and its problem)
+#### A better alternative (and its problem)
 
 An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says.
 
@@ -312,7 +312,7 @@ The problem with this is that all other subclasses of `UIView` then unnecessaril
 
 > …turns into a big Frankenstein monster.
 
-##### The Solution: Protocols to the rescue
+#### The Solution: Protocols to the rescue
    
 She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
 
@@ -357,7 +357,7 @@ override func viewDidLoad() {
 
 Her rudimentary attempt at de-stringifying this would be the more Obj-c approach of using Swift's version of `NSStringFromClass()` – removing the need to manually type out the class name each time and risk a typo. This would replace all the instances of `"FoodTableViewCell"` with `String(FoodTableViewCell)`.
 
-### Modularising
+#### Modularising
 
 Her first step at modularising this would be to create a protocol extension (that only applies to views) with a static variable `reuseIdentifier` returning the string version of the class:
 
