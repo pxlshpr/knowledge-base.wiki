@@ -268,9 +268,9 @@ There really is no limit to where Lorem Ipsum should be used. It doesn't matter 
 
 What are you waiting for? Feel free to give it a try!
 
-## 📣 Talk: MCE^3 – Practical POP in Swift | Natasha
+## 📣 Talk: MCE^3 – Practical Protocol-Oriented Programming in Swift | Natasha
 
-Points out that the examples use in demonstrating POP in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
+She starts the talk by pointing out that the examples use in demonstrating Protocol Oriented Programming (or POP) in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
 
 ### Example: Shaking a UIView subclass
 
@@ -279,9 +279,10 @@ Outlines an example of needing to shake a `UIImageView` for some aspect of her U
 #### Rudimentary Approach
 Her initial approach would be to:
 
-- Find reusable code from StackOverflow to copy across
-- Create a subclass of `UIImageView`, add a function called `shake()` and copy over the code from SO
-- Now use `imageView.shake()` wherever required.
+1. Find reusable code from StackOverflow to copy across
+2. Create a subclass of `UIImageView`
+3. Add a function called `shake()` with code copied over from StackOverflow
+4. Now use `imageView.shake()` liberally
 	
 Describes how – if she then needs to similarly shake a `UIButton`, she'd initially rudimentarily subclass that as well and duplicate the `shake()` func in there (not really!). So, something like:
 ```swift
@@ -327,11 +328,8 @@ extension Shakeable where Self: UIView {
 	}
 }
 	
-class FoodImageView: UIImageView, Shakeable {
-}
-	
-class ActionButton: UIButton, Shakeable {
-}
+class FoodImageView: UIImageView, Shakeable { }
+class ActionButton: UIButton, Shakeable { }
 ```
 
 She also emphasises how protocol extensions make your intention clear – in this case, that these views are meant to *shake*.
