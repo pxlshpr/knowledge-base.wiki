@@ -9,14 +9,10 @@ Sections
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
 7. [📣 Practical Protocol-Oriented Programming in Swift | Natasha Murashev](#-practical-protocol-oriented-programming-in-swift--natasha-murashev)
-9. [📣 Beyond Crusty: Real-World Protocols | Rob Napier](#-beyond-crusty-real-world-protocols--rob-napier)
-10. [📣 Blending Cultures: The Best of Functional, Protocol-, & Object-Oriented Programming | Daniel Steinberg](#-blending-cultures-the-best-of-functional-protocol---object-oriented-programming--daniel-steinberg)
-=
-7. [📣7. [📣 Practical Protocol-Oriented Programming in Swift | @natashatherobot](#-practical-protocol-oriented-programming-in-swift--natashatherobot)
-8. [📣 Practical Protocol-Oriented Programming in Swift @ natashatherobot](#-practical-protocol-oriented-programming-in-swift-natashatherobot)
-9. [      📣 Qractical Protocol-Oriented Programming in Swift @    natashatherobota          ](#-qractical-protocol-oriented-programming-in-swift-----natashatherobota)
->>>>>>>-origin/master
-1 
+8. [📣 Beyond Crusty: Real-World Protocols | Rob Napier](#-beyond-crusty-real-world-protocols--rob-napier)
+9. [📣 Blending Cultures: The Best of Functional, Protocol-, & Object-Oriented Programming | Daniel Steinberg](#-blending-cultures-the-best-of-functional-protocol---object-oriented-programming--daniel-steinberg)
+
+## Section 1
 
 About Lorem Ipsum Generator
 This lorem ipsum generator is made for all the webdesigners, designers, webmasters and others who need lorem ipsum. Generator is made the way that everyone can use it, but especially for projects which need html markup. You can decide which html tags you want and our generator will generate just as you specified.
@@ -414,7 +410,6 @@ She pays homage to the [initial idea by @gonzalezreal on Medium](https://medium.
 
 ## 📣 Practical Protocol-Oriented Programming in Swift | Natasha Murashev
 
-<<<<<<< master
 ## 📣 Beyond Crusty: Real-World Protocols | Rob Napier
 
 ## 📣 Blending Cultures: The Best of Functional, Protocol-, & Object-Oriented Programming | Daniel Steinberg
