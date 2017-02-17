@@ -408,8 +408,8 @@ This makes us code in a way that is arguably how we'd rather interact with Apple
 
 She pays homage to the [initial idea by @gonzalezreal on Medium](https://medium.com/@gonzalezreal/ios-cell-registration-reusing-with-swift-protocol-extensions-and-generics-c5ac4fb5b75e#.ktzumn544)
 
-## 📣 Practical Protocol-Oriented Programming in Swift @ natashatherobot
+## 📣 Practical Protocol-Oriented Programming in Swift | Natasha Murashev
 
-## 📣 Qractical Protocol-Oriented Programming in Swift @  natashatherobot
+## 📣 Beyond Crusty: Real-World Protocols | Rob Napier
 
-## 📣 Talk – Beyon Crusty: Real-World Protocols | @robnapier
+## 📣 Blending Cultures: The Best of Functional, Protocol-, & Object-Oriented Programming | Daniel Steinberg
