@@ -9,7 +9,7 @@ Sections
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
 7. [📣 Practical Protocol-Oriented Programming in Swift | @natashatherobot](#-practical-protocol-oriented-programming-in-swift--natashatherobot)
-8. [📣 Practical Protocol-Oriented Programming in Swift ^ @natashatherobot](#-practical-protocol-oriented-programming-in-swift-natashatherobot)
+8. [📣 Practical Protocol-Oriented Programming in Swift – @natashatherobot](#-practical-protocol-oriented-programming-in-swift-natashatherobot)
 
 ## Section 1 
 
@@ -407,4 +407,4 @@ This makes us code in a way that is arguably how we'd rather interact with Apple
 
 She pays homage to the [initial idea by @gonzalezreal on Medium](https://medium.com/@gonzalezreal/ios-cell-registration-reusing-with-swift-protocol-extensions-and-generics-c5ac4fb5b75e#.ktzumn544)
 
-## 📣 Practical Protocol-Oriented Programming in Swift ^ @natashatherobot
+## 📣 Practical Protocol-Oriented Programming in Swift – @natashatherobot
