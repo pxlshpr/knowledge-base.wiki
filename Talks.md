@@ -8,9 +8,9 @@ Sections
 4. [Section 4](#section-4)
 5. [Section 5](#section-5)
 6. [Section 6](#section-6)
-7. [📣 Practical Protocol-Oriented Programming in Swift | @natashatherobot](#-practical-protocol-oriented-programming-in-swift--natashatherobot)
-8. [📣 Practical Protocol-Oriented Programming in Swift @ natashatherobot](#-practical-protocol-oriented-programming-in-swift-natashatherobot)
-9. [📣 Qractical Protocol-Oriented Programming in Swift @  natashatherobot](#-qractical-protocol-oriented-programming-in-swift---natashatherobot)
+7. [📣 Practical Protocol-Oriented Programming in Swift | Natasha Murashev](#-practical-protocol-oriented-programming-in-swift--natasha-murashev)
+9. [📣 Beyond Crusty: Real-World Protocols | Rob Napier](#-beyond-crusty-real-world-protocols--rob-napier)
+10. [📣 Blending Cultures: The Best of Functional, Protocol-, & Object-Oriented Programming | Daniel Steinberg](#-blending-cultures-the-best-of-functional-protocol---object-oriented-programming--daniel-steinberg)
 
 ## Section 1 
 
@@ -411,3 +411,5 @@ She pays homage to the [initial idea by @gonzalezreal on Medium](https://medium.
 ## 📣 Practical Protocol-Oriented Programming in Swift @ natashatherobot
 
 ## 📣 Qractical Protocol-Oriented Programming in Swift @  natashatherobot
+
+## 📣 Talk – Beyon Crusty: Real-World Protocols | @robnapier
