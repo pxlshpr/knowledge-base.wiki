@@ -10,7 +10,7 @@ Sections
 6. [Section 6](#section-6)
 7. [📣 Practical Protocol-Oriented Programming in Swift | @natashatherobot](#-practical-protocol-oriented-programming-in-swift--natashatherobot)
 8. [📣 Practical Protocol-Oriented Programming in Swift @ natashatherobot](#-practical-protocol-oriented-programming-in-swift-natashatherobot)
-9. [📣 Qractical Protocol-Oriented Programming in Swift @  natashatherobot](#-qractical-protocol-oriented-programming-in-swift--natashatherobot)
+9. [📣 Qractical Protocol-Oriented Programming in Swift @  natashatherobot](#-qractical-protocol-oriented-programming-in-swift---natashatherobot)
 
 ## Section 1 
 
