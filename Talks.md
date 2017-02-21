@@ -6,11 +6,16 @@
 
 ## Practical Protocol-Oriented Programming in Swift | Natasha Murashev
 
-She starts the talk by pointing out that the examples use in demonstrating Protocol Oriented Programming (or POP) in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) aren't really that practical – they are more drawing-based, which could be thought of as a more niche area of Swift.
+Natasha starts the talk by reminding us all that:
+
+> "Swift is a Protocol-Oriented Programming Language"
+> - Professor of Blowing-Your-Mind
+
+She then points out that the examples demonstrated in the [2015 WWDC talk](https://developer.apple.com/videos/play/wwdc2015/408/) were not all that practical, as much as she knew that there was a bigger underlying message. The drawing-based examples are in more of a niche area of Swift. 
 
 ### Example: Shaking a UIView subclass
 
-Outlines an example of needing to shake a `UIImageView` for some aspect of her UI.
+She asks us to imagine a situation where we are asked to write some code that shakes a `UIImageView`.
 
 #### Rudimentary Approach
 Her initial approach would be to:
@@ -18,9 +23,12 @@ Her initial approach would be to:
 1. Find reusable code from StackOverflow to copy across
 2. Create a subclass of `UIImageView`
 3. Add a function called `shake()` with code copied over from StackOverflow
-4. Now use `imageView.shake()` liberally
+4. Use `imageView.shake()` wherever needed
+
+[5:17]**TODO link to YouTube at this timeframe
 	
-Describes how – if she then needs to similarly shake a `UIButton`, she'd initially rudimentarily subclass that as well and duplicate the `shake()` func in there (not really!). So, something like:
+She then asks us to imagine being asked to write a similar shake function for a `UIButton`. Her first rudimentary approach would be to follow the same steps while duplicating the `shake()` function in the new class.
+
 ```swift
 import UIKit
 	
@@ -39,19 +47,21 @@ class ActionButton: UIButton {
 
 #### The Problem
 
-The problem arising with this approach is that it completes violates the DRY (Don't Repeat Yourself) principle of software engineering 101 (that has its own set of cons – like having to maintain both sets of code independently) while excessively creating a whole new subclass just for this.
+The problem is that this violates the DRY (TODO: link to dry wiki) principle of software engineering in addition to excessively creating a new subclass to accomplish this.
 
-#### A better alternative (and its problem)
+#### An Obj-C solution
 
-An alternative to this solution would be to create an extension in Swift (or a category in Obj-C) to `UIView` – this can be thought of as the *Obj-c way of thinking*, she says.
+She then describes an alternative (and, arguably, Obj-C style of approach) to this solution would be to create an extension in Swift (or a category in Obj-C) to the `UIView` class.
 
-The problem with this is that all other subclasses of `UIView` then unnecessarily inherits these extensions. If you then need to add more custom implementation to `UIView`s – say a `dim()` function – these tend to build up into large disorganised files of code with no coherent context. This is especially in the case of swift where extensions don't necessarily have names giving them any context.
+The problem with this approach is that all other subclasses of `UIView` would then redundantly inherit these extensions. Any additional implementation on these extensions would pile up, turning it
 
-> …turns into a big Frankenstein monster.
+> … into a big Frankenstein monster.
 
-#### The Solution: Protocols to the rescue
+#### The Solution: Protocols to the rescue [8:46]
    
-She then suggests creating a *protocol* called `Shakeable` instead. She says to create an *extension* for this protocol that is constrained only to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour. So, something like:
+She then gets to the point of the talk, suggesting to replace extensions with protocols – creating one called `Shakeable` in this instance. She suggests to then create an *extension* for this protocol so that we can constrain in to `UIView`s and implement the `shake()` functions there – so that any non-`UIView`s wouldn't inherit this behaviour.
+
+> The power of protocol extensions come from being able to constrain them to only work for certain classes – making it a very *inert* protocol
 
 ```swift
 import UIKit
@@ -68,7 +78,7 @@ class FoodImageView: UIImageView, Shakeable { }
 class ActionButton: UIButton, Shakeable { }
 ```
 
-She also emphasises how protocol extensions make your intention clear – in this case, that these views are meant to *shake*.
+An immediate benefit of this is that by looking at the class signature alone – and not the actual implementation – we are able to tell that intention for these views are to shake.
 
 If we then want to add in the `dim()` functionality – we could simply include this in another (constrained) protocol extension called `Dimmable`, simply concatenating this to the list of protocols like so: `class FoodImageView: UIImageView, Dimmable { }` 
 		
