@@ -1,6 +1,15 @@
 ---
 
-[Swift Evolution: a handful of things](http://ericasadun.com/2016/03/08/swift-evolution-a-handful-of-things/) • *Erica Sadun* • March 8, 2016
+[Type erasure using closures in Swift](https://medium.com/@johnsundell/type-erasure-using-closures-in-swift-1e6125231f8#.m77efv4hr) • *[John Sundell](https://medium.com/@johnsundell)* • February 24, 2017 
+
+- John wants to highlight a situation that occurs when dealing with generics in Siwft, and how usually solves it using a [type erasure](https://en.m.wikipedia.org/wiki/Type_erasure) technique based on closures.
+    - Type erasure refers tot he compile-time process by which explicit type annotation are removed from a program, before it is executed at run-time.
+- The situation is writing a model-loading function using generics so as to not repeat it for every single model in the app.
+- 
+
+---
+
+[Swift Evolution: a handful of things](http://ericasadun.com/2016/03/08/swift-evolution-a-handful-of-things/) • *[Erica Sadun](http://ericasadun.com)* • March 8, 2016
 
 - She wants to share a handful of Swift proposals that were never fleshed out
     - Better compiler directives
@@ -16,4 +25,3 @@
     - Other little things like decimal types, re-imagining ranges and intervals and extending guard constructs.
     
 ---
-
