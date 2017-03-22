@@ -10,6 +10,8 @@
     - When something has to be *changed*
     - declared with `apply_filters()`
     - used with `add_filters()`
+
+> From [Zell's blog](https://zellwk.com/blog/wordpress-actions-and-filters/)
     
 ## Hooks
 
