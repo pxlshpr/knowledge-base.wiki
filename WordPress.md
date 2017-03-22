@@ -1,5 +1,16 @@
 # WordPress
 
+## TL;DR – Actions vs Filters
+
+- Actions
+    - When something has to be *added*
+    - declared with `add_action()`
+    - used with `do_action()`
+- Filters
+    - When something has to be *changed*
+    - declared with `apply_filters()`
+    - used with `add_filters()`
+    
 ## Hooks
 
 - WordPress hooks refer to two things – actions and filters.
