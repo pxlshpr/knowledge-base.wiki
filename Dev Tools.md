@@ -19,7 +19,10 @@ Sections
 
 2. How to make git **forget about a file** that's been added to `.gitignore`?
 
-   > `git rm --cached <file>`
+   ```
+   git rm --cached <file>
+   ```
+  
 
    *from [StackOverflow](http://stackoverflow.com/questions/1274057/how-to-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)*
    
