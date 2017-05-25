@@ -11,17 +11,7 @@ Sections
 | ---     | ---      |
 | `git pull` |  pull = fetch + merge. Always pull after committing. |
 |  `git rm -r --cached <folder>`<br>`git commit -a -m "Removes <folder>"` | Forget a folder (or file) that had been committed earlier. |
-
-
-| Status | Response  |
-| ------ | --------- |
-| 200    | `json`                          |
-|        | `   {`                          |
-|        | ` "id": 10,`                    |
-|        | ` "username": "alanpartridge",` |
-|        | ` more code...`                 |
-|        | `}`                             |
-| 400    |                                 |
+|  ```git rm -r --cached <folder>```<br>```git commit -a -m "Removes <folder>"``` | Forget a folder (or file) that had been committed earlier. |
 
 
 ## 2. Continuous Integration
