@@ -13,7 +13,7 @@ Sections
 |  `git rm -r --cached <folder>`<br>`git commit -a -m "Removes <folder>"` | Forget a folder (or file) that had been committed earlier. |
 |  ```git rm -r --cached <folder>```<br>```git commit -a -m "Removes <folder>"``` | Forget a folder (or file) that had been committed earlier. |
 |  ```git rm -r --cached <folder><br>git commit -a -m "Removes <folder>"``` | Forget a folder (or file) that had been committed earlier. |
-|  <pre>git rm -r --cached <folder><br>git commit -a -m "Removes <folder>"</pre> | Forget a folder (or file) that had been committed earlier. |
+|  <pre lang="git">git rm -r --cached <folder><br>git commit -a -m "Removes `<folder>`"</pre> | Forget a folder (or file) that had been committed earlier. |
 
 ## 2. Continuous Integration
 
