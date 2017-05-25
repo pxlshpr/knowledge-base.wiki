@@ -9,7 +9,7 @@ Sections
 
 | Command | Comments |
 | ---     | ---      |
-| `git pull` |  pull = fetch + merge. Always pull after committing. |
+| <pre lang="git">git pull</pre> |  *pull = fetch + merge*<br>Always pull after committing. |
 |  <pre lang="git">git rm -r --cached `<folder>`<br>git commit -a -m "Removes `<folder>`"</pre> | Forget a folder (or file) that had been committed earlier. |
 
 ## 2. Continuous Integration
