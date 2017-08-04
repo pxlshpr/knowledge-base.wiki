@@ -36,3 +36,5 @@ Sections
 | ---     | ---      |
 | <pre lang="git">git tag 0.1<br>git push --tags"</pre> | Tag the last commit and push the tag(s). |
 | <pre lang="git">git tag -d 0.1<br>git push origin :0.1"</pre> | Delete a tag and push the change. |
+| `git tag` | List local tags. |
+| `git ls-remote --tags origin` | List remote tags on origin. |
