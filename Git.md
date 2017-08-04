@@ -29,3 +29,10 @@ Sections
 | Command | Comments |
 | ---     | ---      |
 | `git archive --format zip --output /full/path/to/zipfile.zip <commit_hash>` | Export a zip archive of a specific commit. |
+
+## 4. Tagging
+
+| Command | Comments |
+| ---     | ---      |
+| <pre lang="git">git tag 0.1<br>git push --tags"</pre> | Tag the last commit and push the tag(s). |
+| <pre lang="git">git tag -d 0.1<br>git push origin :0.1"</pre> | Delete a tag and push the change. |
