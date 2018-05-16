@@ -39,3 +39,11 @@ Sections
 
 #### Reading:
 - [Sed - An Introduction and Tutorial by Bruce Barnett](http://www.grymoire.com/Unix/Sed.html)
+
+## 5. File manipulation
+
+Run this to remove trailing whitespace from all swift files (to pass the linter).  
+```
+find . -name '*.swift' | xargs -I{} sed -i '' 's/[[:space:]]*$//g' {}
+```
+*[source](http://villageblacksmith.consulting/removing-whitespace-mac)*
