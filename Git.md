@@ -2,25 +2,26 @@
 
 Sections
 --------
-1. [Workflows](#1-workflows)
+1. [Basics](#1-basics)
 2. [Branching](#2-branching)
 3. [Making Changes](#3-making-changes)
 4. [Tagging](#4-tagging)
 5. [Exporting](#5-exporting)
 
-## 1. Workflows
+## 1. Basics
 
 | Command | Comments |
 | ---     | ---      |
-| `git pull` |  *pull = fetch + merge*<br>Always pull after committing. |
 | `git remote show origin` | Lists out all remote branches (along with some other details). | 
 | `git ls-remote`| List all references (branches and heads) along with the SHA1 of their latest commits. |
 | `git fetch` | `git fetch` just "downloads" the changes from the remote to your local repository. |
-| `git pull` | `git pull` downloads the changes and merges them into your current branch. |
+| `git pull` | `git pull` downloads the changes and merges them into your current branch, making it a `fetch` + `merge`.<br>*Always pull after committing.*|
 
 ## 2. Branching
 | Command | Comments |
 | ---     | ---      |
+| `git branch` | List branches (the asterisk denotes the current branch) |
+| `git branch -a` | List all branches (local and remote) |
 | <pre lang="git">git checkout -b `<branch>`<br>git push -u origin `<branch>` | Create a branch and switch to it at the same time. |
 | <pre lang="git">git checkout master<br>git pull<br>git pull origin `<branch>`<br>git push | Merge a branch into master. |
 | `git push -d origin <branch>` | Delete a remote branch |
