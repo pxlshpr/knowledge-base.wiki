@@ -14,7 +14,7 @@ Sections
 | ---     | ---      |
 | `git fetch` | `git fetch` just "downloads" the changes from the remote to your local repository. |
 | `git pull` | `git pull` downloads the changes and merges them into your current branch, making it a `fetch` + `merge`.<br>*Always pull after committing.*|
-| `git ls-remote`| List all references (branches and heads) along with the SHA1 of their latest commits. |
+| <pre lang="git">git ls-remote| List all references (branches and heads) along with the SHA1 of their latest commits. |
 
 ## 2. Branching
 | Command | Comments |
