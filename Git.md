@@ -2,7 +2,7 @@
 
 Sections
 --------
-1. [Standard Procedures](#1-standard-procedures)
+1. [Workflows](#1-workflows)
 2. [Making Changes](#2-making-changes)
 
 ## 1. Workflows
