@@ -14,8 +14,8 @@ Sections
 | `git ls-remote`| List all references (branches and heads) along with the SHA1 of their latest commits. |
 | `git fetch` | Updates your remote references. |
 | `git remote -r` | List out all remote branches (only works after a `fetch`). |
-| <pre lang="git">git checkout -b `<branch_name>`<br>git push -u origin `<branch_name>` | Create a branch and switch to it at the same time. |
-| <pre lang="git">git checkout master<br>git pull<br>git pull origin `<branch_name>`<br>git push | Merge a branch into master. |
+| <pre lang="git">git checkout -b `<branch>`<br>git push -u origin `<branch>` | Create a branch and switch to it at the same time. |
+| <pre lang="git">git checkout master<br>git pull<br>git pull origin `<branch>`<br>git push | Merge a branch into master. |
 
 ## 2. Making Changes
 
@@ -23,8 +23,8 @@ Sections
 | ---     | ---      |
 | <pre lang="git">git rm -r --cached `<folder>`<br>git commit -a -m "Removes `<folder>`"</pre> | Forget a folder (or file) that had been committed earlier. |
 | `git reset --hard <commit_hash>` | Revert repo to a previous commit |
-| `git push --delete origin <branch_name>` | Delete a remote branch |
-| `git branch -d <branch_name>` | Delete a local branch |
+| `git push -d origin <branch>` | Delete a remote branch |
+| `git branch -d <branch>` | Delete a local branch |
 
 ## 3. Exporting
 
