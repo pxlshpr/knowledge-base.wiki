@@ -16,7 +16,7 @@ Sections
 | `git remote show origin` | Lists out all remote branches (along with some other details). | 
 | `git ls-remote`| List all references (branches and heads) along with the SHA1 of their latest commits. |
 | `git fetch` | `git fetch` just "downloads" the changes from the remote to your local repository. |
-| `git pull` | git pull downloads the changes and merges them into your current branch. |
+| `git pull` | `git pull` downloads the changes and merges them into your current branch. |
 
 ## 2. Branching
 | Command | Comments |
